@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <job>
+      <id>3939924</id>
+      <size>79</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-05-02 15:48:29.420317+00:00</created>
+      <updated>2026-05-02 16:02:59.800556+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>78</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>3938252</id>
+          <start>0</start>
+          <stop>78</stop>
+          <url>https://app.cvat.ai/api/jobs/3939924/dataset/export/api/jobs/3939924</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>mapinchuk</username>
+        <email>mapinchuk12@gmail.com</email>
+      </owner>
+      <assignee>
+        <username>mapinchuk</username>
+        <email>mapinchuk12@gmail.com</email>
+      </assignee>
+      <labels>
+        <label>
+          <name>number</name>
+          <color>#33c1be</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+    </job>
+    <dumped>2026-05-02 16:04:38.288288+00:00</dumped>
+  </meta>
+  <image id="0" name="Cars378.png" width="400" height="307">
+    <box label="number" source="manual" occluded="0" xtl="114.57" ytl="90.29" xbr="256.03" ybr="140.12" z_order="0">
+    </box>
+  </image>
+  <image id="1" name="Cars379.png" width="400" height="353">
+    <box label="number" source="manual" occluded="0" xtl="194.40" ytl="195.30" xbr="350.14" ybr="245.70" z_order="0">
+    </box>
+  </image>
+  <image id="2" name="Cars38.png" width="386" height="400">
+    <box label="number" source="manual" occluded="0" xtl="168.39" ytl="194.14" xbr="239.41" ybr="229.43" z_order="0">
+    </box>
+  </image>
+  <image id="3" name="Cars380.png" width="400" height="225">
+    <box label="number" source="manual" occluded="0" xtl="314.08" ytl="100.29" xbr="364.43" ybr="118.72" z_order="0">
+    </box>
+  </image>
+  <image id="4" name="Cars381.png" width="400" height="225">
+    <box label="number" source="manual" occluded="0" xtl="66.18" ytl="130.66" xbr="146.13" ybr="154.80" z_order="0">
+    </box>
+  </image>
+  <image id="5" name="Cars382.png" width="400" height="300">
+    <box label="number" source="manual" occluded="0" xtl="146.24" ytl="206.05" xbr="284.15" ybr="237.42" z_order="0">
+    </box>
+  </image>
+  <image id="6" name="Cars383.png" width="400" height="267">
+    <box label="number" source="manual" occluded="0" xtl="53.26" ytl="216.98" xbr="87.29" ybr="225.70" z_order="0">
+    </box>
+  </image>
+  <image id="7" name="Cars384.png" width="400" height="300">
+    <box label="number" source="manual" occluded="0" xtl="215.85" ytl="193.30" xbr="271.41" ybr="234.15" z_order="0">
+    </box>
+  </image>
+  <image id="8" name="Cars385.png" width="400" height="250">
+    <box label="number" source="manual" occluded="0" xtl="71.86" ytl="64.67" xbr="312.60" ybr="191.31" z_order="0">
+    </box>
+  </image>
+  <image id="9" name="Cars386.png" width="600" height="450">
+    <box label="number" source="manual" occluded="0" xtl="76.23" ytl="303.68" xbr="216.42" ybr="368.87" z_order="0">
+    </box>
+  </image>
+  <image id="10" name="Cars387.png" width="430" height="286">
+    <box label="number" source="manual" occluded="0" xtl="171.86" ytl="193.64" xbr="251.93" ybr="212.64" z_order="0">
+    </box>
+  </image>
+  <image id="11" name="Cars389.png" width="600" height="450">
+    <box label="number" source="manual" occluded="0" xtl="75.74" ytl="305.64" xbr="217.40" ybr="366.42" z_order="0">
+    </box>
+  </image>
+  <image id="12" name="Cars39.png" width="400" height="300">
+    <box label="number" source="manual" occluded="0" xtl="221.08" ytl="178.92" xbr="325.33" ybr="210.29" z_order="0">
+    </box>
+  </image>
+  <image id="13" name="Cars390.png" width="400" height="300">
+    <box label="number" source="manual" occluded="0" xtl="7.35" ytl="141.01" xbr="46.90" ybr="160.95" z_order="0">
+    </box>
+  </image>
+  <image id="14" name="Cars391.png" width="431" height="242">
+    <box label="number" source="manual" occluded="0" xtl="270.60" ytl="163.36" xbr="320.94" ybr="191.05" z_order="0">
+    </box>
+  </image>
+  <image id="15" name="Cars392.png" width="400" height="262">
+    <box label="number" source="manual" occluded="0" xtl="141.07" ytl="148.55" xbr="262.08" ybr="208.77" z_order="0">
+    </box>
+  </image>
+  <image id="16" name="Cars395.png" width="400" height="301">
+    <box label="number" source="manual" occluded="0" xtl="239.84" ytl="182.62" xbr="287.38" ybr="204.26" z_order="0">
+    </box>
+  </image>
+  <image id="17" name="Cars397.png" width="400" height="299">
+    <box label="number" source="manual" occluded="0" xtl="142.20" ytl="170.99" xbr="211.25" ybr="207.80" z_order="0">
+    </box>
+  </image>
+  <image id="18" name="Cars398.png" width="400" height="300">
+    <box label="number" source="manual" occluded="0" xtl="37.09" ytl="135.10" xbr="203.40" ybr="228.60" z_order="0">
+    </box>
+  </image>
+  <image id="19" name="Cars399.png" width="400" height="225">
+    <box label="number" source="manual" occluded="0" xtl="103.04" ytl="60.58" xbr="315.37" ybr="164.15" z_order="0">
+    </box>
+  </image>
+  <image id="20" name="Cars4.png" width="590" height="350">
+    <box label="number" source="manual" occluded="0" xtl="88.81" ytl="65.31" xbr="536.39" ybr="235.68" z_order="0">
+    </box>
+  </image>
+  <image id="21" name="Cars40.png" width="400" height="225">
+    <box label="number" source="manual" occluded="0" xtl="258.27" ytl="181.02" xbr="317.97" ybr="199.45" z_order="0">
+    </box>
+  </image>
+  <image id="22" name="Cars400.png" width="400" height="267">
+    <box label="number" source="manual" occluded="0" xtl="303.97" ytl="192.54" xbr="340.62" ybr="214.36" z_order="0">
+    </box>
+  </image>
+  <image id="23" name="Cars402.png" width="450" height="270">
+    <box label="number" source="manual" occluded="0" xtl="366.32" ytl="166.62" xbr="432.21" ybr="181.91" z_order="0">
+    </box>
+  </image>
+  <image id="24" name="Cars403.png" width="400" height="320">
+    <box label="number" source="manual" occluded="0" xtl="294.64" ytl="190.14" xbr="332.30" ybr="207.22" z_order="0">
+    </box>
+  </image>
+  <image id="25" name="Cars404.png" width="370" height="400">
+    <box label="number" source="manual" occluded="0" xtl="162.11" ytl="209.39" xbr="233.57" ybr="243.38" z_order="0">
+    </box>
+  </image>
+  <image id="26" name="Cars405.png" width="586" height="331">
+    <box label="number" source="manual" occluded="0" xtl="246.05" ytl="213.04" xbr="295.10" ybr="227.49" z_order="0">
+    </box>
+  </image>
+  <image id="27" name="Cars406.png" width="600" height="411">
+    <box label="number" source="manual" occluded="0" xtl="248.74" ytl="184.45" xbr="376.34" ybr="226.09" z_order="0">
+    </box>
+  </image>
+  <image id="28" name="Cars407.png" width="400" height="267">
+    <box label="number" source="manual" occluded="0" xtl="314.70" ytl="184.40" xbr="341.20" ybr="196.90" z_order="0">
+    </box>
+  </image>
+  <image id="29" name="Cars408.png" width="400" height="267">
+    <box label="number" source="manual" occluded="0" xtl="160.29" ytl="216.98" xbr="185.01" ybr="226.57" z_order="0">
+    </box>
+  </image>
+  <image id="30" name="Cars41.png" width="301" height="400">
+    <box label="number" source="manual" occluded="0" xtl="106.91" ytl="179.32" xbr="157.45" ybr="205.90" z_order="0">
+    </box>
+  </image>
+  <image id="31" name="Cars43.png" width="471" height="270">
+    <box label="number" source="manual" occluded="0" xtl="152.07" ytl="120.47" xbr="318.04" ybr="162.34" z_order="0">
+    </box>
+  </image>
+  <image id="32" name="Cars45.png" width="400" height="251">
+    <box label="number" source="manual" occluded="0" xtl="200.42" ytl="101.99" xbr="290.38" ybr="179.37" z_order="0">
+    </box>
+  </image>
+  <image id="33" name="Cars46.png" width="400" height="353">
+    <box label="number" source="manual" occluded="0" xtl="194.41" ytl="196.87" xbr="348.22" ybr="245.32" z_order="0">
+    </box>
+  </image>
+  <image id="34" name="Cars47.png" width="400" height="300">
+    <box label="number" source="manual" occluded="0" xtl="6.70" ytl="141.67" xbr="47.88" ybr="162.58" z_order="0">
+    </box>
+  </image>
+  <image id="35" name="Cars48.png" width="400" height="225">
+    <box label="number" source="manual" occluded="0" xtl="95.26" ytl="116.13" xbr="289.68" ybr="157.14" z_order="0">
+    </box>
+  </image>
+  <image id="36" name="Cars49.png" width="400" height="253">
+    <box label="number" source="manual" occluded="0" xtl="265.72" ytl="161.76" xbr="315.60" ybr="198.42" z_order="0">
+    </box>
+  </image>
+  <image id="37" name="Cars5.png" width="400" height="295">
+    <box label="number" source="manual" occluded="0" xtl="211.09" ytl="216.90" xbr="244.83" ybr="237.15" z_order="0">
+    </box>
+  </image>
+  <image id="38" name="Cars50.png" width="590" height="350">
+    <box label="number" source="manual" occluded="0" xtl="89.58" ytl="63.39" xbr="535.62" ybr="237.60" z_order="0">
+    </box>
+  </image>
+  <image id="39" name="Cars51.png" width="400" height="266">
+    <box label="number" source="manual" occluded="0" xtl="264.18" ytl="141.84" xbr="321.26" ybr="160.68" z_order="0">
+    </box>
+  </image>
+  <image id="40" name="Cars52.png" width="400" height="300">
+    <box label="number" source="manual" occluded="0" xtl="223.04" ytl="179.90" xbr="325.65" ybr="210.62" z_order="0">
+    </box>
+  </image>
+  <image id="41" name="Cars53.png" width="400" height="288">
+    <box label="number" source="manual" occluded="0" xtl="145.89" ytl="188.71" xbr="258.83" ybr="215.07" z_order="0">
+    </box>
+  </image>
+  <image id="42" name="Cars54.png" width="400" height="300">
+    <box label="number" source="manual" occluded="0" xtl="145.59" ytl="62.26" xbr="258.66" ybr="121.73" z_order="0">
+    </box>
+  </image>
+  <image id="43" name="Cars55.png" width="400" height="299">
+    <box label="number" source="manual" occluded="0" xtl="141.88" ytl="169.69" xbr="211.58" ybr="207.15" z_order="0">
+    </box>
+  </image>
+  <image id="44" name="Cars56.png" width="400" height="192">
+    <box label="number" source="manual" occluded="0" xtl="51.13" ytl="80.82" xbr="342.63" ybr="148.57" z_order="0">
+    </box>
+  </image>
+  <image id="45" name="Cars57.png" width="431" height="242">
+    <box label="number" source="manual" occluded="0" xtl="271.44" ytl="163.92" xbr="321.50" ybr="189.93" z_order="0">
+    </box>
+  </image>
+  <image id="46" name="Cars58.png" width="400" height="247">
+    <box label="number" source="manual" occluded="0" xtl="152.78" ytl="165.48" xbr="241.84" ybr="189.42" z_order="0">
+    </box>
+  </image>
+  <image id="47" name="Cars59.png" width="400" height="300">
+    <box label="number" source="manual" occluded="0" xtl="322.39" ytl="156.37" xbr="374.35" ybr="178.92" z_order="0">
+    </box>
+  </image>
+  <image id="48" name="Cars6.png" width="500" height="375">
+    <box label="number" source="manual" occluded="0" xtl="112.96" ytl="105.81" xbr="386.65" ybr="244.70" z_order="0">
+    </box>
+  </image>
+  <image id="49" name="Cars60.png" width="400" height="300">
+    <box label="number" source="manual" occluded="0" xtl="49.84" ytl="97.22" xbr="364.54" ybr="175.65" z_order="0">
+    </box>
+  </image>
+  <image id="50" name="Cars61.png" width="400" height="300">
+    <box label="number" source="manual" occluded="0" xtl="41.67" ytl="130.56" xbr="204.41" ybr="232.19" z_order="0">
+    </box>
+  </image>
+  <image id="51" name="Cars64.png" width="400" height="267">
+    <box label="number" source="manual" occluded="0" xtl="124.80" ytl="186.10" xbr="340.32" ybr="227.74" z_order="0">
+    </box>
+  </image>
+  <image id="52" name="Cars65.png" width="520" height="424">
+    <box label="number" source="manual" occluded="0" xtl="204.33" ytl="202.99" xbr="303.17" ybr="261.19" z_order="0">
+    </box>
+  </image>
+  <image id="53" name="Cars67.png" width="553" height="275">
+    <box label="number" source="manual" occluded="0" xtl="188.94" ytl="221.81" xbr="329.97" ybr="248.37" z_order="0">
+    </box>
+  </image>
+  <image id="54" name="Cars68.png" width="400" height="268">
+    <box label="number" source="manual" occluded="0" xtl="191.10" ytl="145.53" xbr="241.61" ybr="167.14" z_order="0">
+    </box>
+  </image>
+  <image id="55" name="Cars69.png" width="400" height="267">
+    <box label="number" source="manual" occluded="0" xtl="73.32" ytl="155.32" xbr="130.33" ybr="178.58" z_order="0">
+    </box>
+  </image>
+  <image id="56" name="Cars7.png" width="400" height="279">
+    <box label="number" source="manual" occluded="0" xtl="168.23" ytl="136.47" xbr="208.65" ybr="150.15" z_order="0">
+    </box>
+  </image>
+  <image id="57" name="Cars70.png" width="400" height="226">
+    <box label="number" source="manual" occluded="0" xtl="179.36" ytl="116.26" xbr="211.80" ybr="132.87" z_order="0">
+    </box>
+  </image>
+  <image id="58" name="Cars73.png" width="400" height="225">
+    <box label="number" source="manual" occluded="0" xtl="120.95" ytl="23.98" xbr="283.45" ybr="69.14" z_order="0">
+    </box>
+  </image>
+  <image id="59" name="Cars74.png" width="400" height="267">
+    <box label="number" source="manual" occluded="0" xtl="113.75" ytl="116.05" xbr="278.37" ybr="155.61" z_order="0">
+    </box>
+  </image>
+  <image id="60" name="Cars76.png" width="480" height="360">
+    <box label="number" source="manual" occluded="0" xtl="0.00" ytl="76.70" xbr="473.90" ybr="245.69" z_order="0">
+    </box>
+  </image>
+  <image id="61" name="Cars78.png" width="400" height="300">
+    <box label="number" source="manual" occluded="0" xtl="149.18" ytl="208.99" xbr="247.22" ybr="237.75" z_order="0">
+    </box>
+  </image>
+  <image id="62" name="Cars79.png" width="600" height="531">
+    <box label="number" source="manual" occluded="0" xtl="240.16" ytl="363.25" xbr="352.37" ybr="417.04" z_order="0">
+    </box>
+  </image>
+  <image id="63" name="Cars80.png" width="400" height="295">
+    <box label="number" source="manual" occluded="0" xtl="92.51" ytl="144.92" xbr="282.10" ybr="188.94" z_order="0">
+    </box>
+  </image>
+  <image id="64" name="Cars81.png" width="400" height="300">
+    <box label="number" source="manual" occluded="0" xtl="295.26" ytl="100.82" xbr="330.23" ybr="122.71" z_order="0">
+    </box>
+  </image>
+  <image id="65" name="Cars83.png" width="600" height="450">
+    <box label="number" source="manual" occluded="0" xtl="251.23" ytl="296.32" xbr="326.23" ybr="333.58" z_order="0">
+    </box>
+  </image>
+  <image id="66" name="Cars88.png" width="400" height="300">
+    <box label="number" source="manual" occluded="0" xtl="168.46" ytl="146.57" xbr="243.63" ybr="169.77" z_order="0">
+    </box>
+  </image>
+  <image id="67" name="Cars89.png" width="400" height="262">
+    <box label="number" source="manual" occluded="0" xtl="235.54" ytl="82.05" xbr="267.22" ybr="94.32" z_order="0">
+    </box>
+  </image>
+  <image id="68" name="Cars9.png" width="442" height="333">
+    <box label="number" source="manual" occluded="0" xtl="164.97" ytl="223.81" xbr="273.07" ybr="247.38" z_order="0">
+    </box>
+  </image>
+  <image id="69" name="Cars90.png" width="400" height="300">
+    <box label="number" source="manual" occluded="0" xtl="79.58" ytl="204.74" xbr="96.24" ybr="220.43" z_order="0">
+    </box>
+  </image>
+  <image id="70" name="Cars91.png" width="400" height="253">
+    <box label="number" source="manual" occluded="0" xtl="266.00" ytl="162.59" xbr="313.40" ybr="197.04" z_order="0">
+    </box>
+  </image>
+  <image id="71" name="Cars92.png" width="600" height="400">
+    <box label="number" source="manual" occluded="0" xtl="277.15" ytl="190.65" xbr="396.54" ybr="265.16" z_order="0">
+    </box>
+  </image>
+  <image id="72" name="Cars93.png" width="400" height="251">
+    <box label="number" source="manual" occluded="0" xtl="348.34" ytl="120.58" xbr="367.21" ybr="131.52" z_order="0">
+    </box>
+  </image>
+  <image id="73" name="Cars94.png" width="400" height="319">
+    <box label="number" source="manual" occluded="0" xtl="177.60" ytl="207.45" xbr="251.27" ybr="250.19" z_order="0">
+    </box>
+  </image>
+  <image id="74" name="Cars95.png" width="600" height="400">
+    <box label="number" source="manual" occluded="0" xtl="273.66" ytl="188.91" xbr="398.71" ybr="265.16" z_order="0">
+    </box>
+  </image>
+  <image id="75" name="Cars96.png" width="400" height="248">
+    <box label="number" source="manual" occluded="0" xtl="132.33" ytl="125.50" xbr="263.36" ybr="160.89" z_order="0">
+    </box>
+  </image>
+  <image id="76" name="Cars97.png" width="400" height="300">
+    <box label="number" source="manual" occluded="0" xtl="92.32" ytl="101.80" xbr="298.53" ybr="181.86" z_order="0">
+    </box>
+  </image>
+  <image id="77" name="Cars98.png" width="370" height="400">
+    <box label="number" source="manual" occluded="0" xtl="74.97" ytl="188.47" xbr="255.36" ybr="278.67" z_order="0">
+    </box>
+  </image>
+  <image id="78" name="Cars99.png" width="375" height="500">
+    <box label="number" source="manual" occluded="0" xtl="70.39" ytl="195.28" xbr="265.38" ybr="273.71" z_order="0">
+    </box>
+  </image>
+</annotations>

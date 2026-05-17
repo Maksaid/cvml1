@@ -1,0 +1,2 @@
+# YOLO fine-tuned weights exceed GitHub's 100 MB file limit
+content/plates_project/yolo_plate_detector/best.pt filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,9 @@
+{
+  "model": "yolov8m",
+  "classes": {
+    "0": "license_plate"
+  },
+  "imgsz": 640,
+  "epochs": 50,
+  "source": "runs\\detect\\plate_detector\\weights\\best.pt"
+}

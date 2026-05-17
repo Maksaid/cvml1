@@ -1,0 +1,40 @@
+# Virtual environments
+venv_ocr/
+venv*/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Training runs & caches
+runs/
+*.cache
+
+# ── Datasets (download separately; see notebooks for paths) ──
+content/number_car_detect/
+content/autoriaNumberplateOcrRu/
+content/plates_project/dataset/
+content/*.zip
+
+# Base Ultralytics weights at repo root (downloaded on first run)
+/yolov8m.pt
+/yolo26n.pt
+
+# Scratch / local helpers
+_patch_pipeline.py
+_nb_extract.txt
+_ocr_err.log
+_*.py
+_*.txt
+_*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
